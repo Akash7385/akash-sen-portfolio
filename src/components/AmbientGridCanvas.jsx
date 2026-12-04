@@ -40,6 +40,7 @@ export default function AmbientGridCanvas() {
     window.addEventListener('resize', resize);
     window.addEventListener('mousemove', handleMove, { passive: true });
     window.addEventListener('mouseleave', handleLeave);
+    
 
     let tick = 0;
     const spacing = 34;
